@@ -1,0 +1,228 @@
+
+:root {
+  --croissant-light: #fbe8c7;
+  --croissant-gold: #e8b86d;
+  --croissant-brown: #a57548;
+  --dark-text: #4d3a2a;
+  --shadow-light: rgba(165, 117, 72, 0.4);
+}
+
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--croissant-light);
+  color: var(--dark-text);
+  margin: 0;
+  padding: 20px;
+  text-align: center;
+}
+
+h1, h2, h3 {
+  margin: 10px 0;
+}
+
+p {
+  line-height: 1.6;
+  margin: 15px 0;
+}
+
+
+nav {
+  background: var(--croissant-gold);
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+nav a.active {
+  text-decoration: underline;
+}
+
+
+.croissant-photo, .about-photo {
+  max-width: 90%;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px var(--shadow-light);
+  margin: 20px 0;
+}
+
+.email-link {
+  display: inline-block;
+  margin-top: 10px;
+  background: var(--croissant-brown);
+  color: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.email-link:hover {
+  background: var(--croissant-gold);
+  color: var(--dark-text);
+  box-shadow: 0 4px 12px var(--shadow-light);
+}
+
+.btn {
+  display: inline-block;
+  background: var(--croissant-gold);
+  color: var(--dark-text);
+  padding: 10px 25px;
+  margin: 10px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  background: var(--croissant-brown);
+  color: white;
+  box-shadow: 0 4px 12px var(--shadow-light);
+}
+
+
+.section {
+  margin: 30px 0;
+}
+
+.card {
+  background: white;
+  border-radius: 15px;
+  padding: 20px;
+  margin: 15px auto;
+  max-width: 400px;
+  box-shadow: 0 4px 15px var(--shadow-light);
+  text-align: left;
+}
+
+
+a {
+  color: var(--dark-text);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+
+@media (max-width: 768px) {
+  nav {
+    padding: 10px;
+  }
+
+  .card {
+    max-width: 90%;
+    padding: 15px;
+  }
+
+  .croissant-photo, .about-photo {
+    max-width: 100%;
+  }
+}
+/* عکس‌های ردیفی با فاصله و سایز مشخص */
+.row-images {
+  display: flex;            /* چینش افقی */
+  justify-content: center;  /* وسط چین */
+  gap: 20px;                /* فاصله بین عکس‌ها */
+  flex-wrap: wrap;          /* اجازه می‌دهد عکس‌ها به خط بعد بروند اگر فضای کافی نباشد */
+  margin-bottom: 30px;      /* فاصله پایین کل ردیف */
+}
+
+.row-images img {
+  width: 150px;             /* عرض ثابت عکس */
+  height: 150px;            /* ارتفاع ثابت عکس */
+  object-fit: cover;        /* برش عکس‌ها به اندازه مشخص بدون تغییر نسبت */
+  border-radius: 12px;      /* گوشه‌های گرد */
+  box-shadow: 0 4px 8px rgba(165, 117, 72, 0.3); /* سایه ملایم */
+  transition: transform 0.3s ease; /* افکت هاور */
+}
+
+.row-images img:hover {
+  transform: scale(1.05); /* کمی بزرگ شدن هنگام هاور */
+}
+/* Contact Page Styles */
+.contact-section {
+  background: var(--croissant-gold);
+  padding: 40px 25px;
+  border-radius: 20px;
+  max-width: 700px;
+  margin: 50px auto 60px auto;
+  box-shadow: 0 6px 15px rgba(165, 117, 72, 0.25);
+  text-align: center;
+}
+
+.contact-section h1,
+.contact-section h2 {
+  color: var(--croissant-brown);
+  margin-bottom: 10px;
+}
+
+.contact-section h1 {
+  font-size: 32px;
+}
+
+.contact-section h2 {
+  font-size: 20px;
+  font-weight: 400;
+}
+
+.contact-section form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 5px;
+  margin-bottom: 5px;
+}
+
+.contact-section input,
+.contact-section textarea {
+  padding: 12px 15px;
+  border-radius: 12px;
+  border: 1px solid rgba(165, 117, 72, 0.5);
+  font-size: 16px;
+  font-family: inherit;
+}
+
+.contact-section input:focus,
+.contact-section textarea:focus {
+  outline: none;
+  border-color: var(--croissant-brown);
+  box-shadow: 0 0 10px rgba(165, 117, 72, 0.3);
+}
+
+.contact-section button {
+ width: 150px;            
+  margin: 20px auto 0 auto;  
+  display: block;         
+  padding: 12px 20px;       
+  background: var(--croissant-brown);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-align: center;
+}
+.contact-section button:hover {
+  background: var(--croissant-gold);
+  color: var(--dark-text);
+  box-shadow: 0 6px 15px var(--shadow-light);
+  transform: translateY(-2px);
+}
